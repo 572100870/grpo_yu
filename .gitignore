@@ -1,0 +1,41 @@
+# Virtual environments
+.venv*/
+
+# IDE / tool configs
+.claude/
+.recode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Experiment results & outputs
+Results_*/
+outputs/
+outputs_*/
+eval_outputs/
+grpo_step1_demo_output/
+analysis_report_*/
+analysis_noevo_vs_evo_*/
+
+# Backup files
+*.bak_*
+
+# Data directories
+data/
+fake_data/
+eval_data/
+yu_data/
+
+# Logs
+*.log
+.env
+
+# Debug
+Debug_and_Improve/
+
+# Misc
+nodesource_setup_18.sh
+20251106_FIxed-Feedback_Results/

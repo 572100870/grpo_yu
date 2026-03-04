@@ -1,0 +1,10 @@
+# Optional Step1 backends (install on demand)
+#
+# LangGraph workflow engine
+langgraph
+langgraph-reflection
+#
+# Microsoft AutoGen (AgentChat + OpenAI client extension)
+autogen-agentchat
+autogen-ext[openai]
+
